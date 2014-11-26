@@ -13,10 +13,27 @@ The main features of Xigt are:
 * lean but versatile schema for standard data
 * easily extensible for other kinds of data
 
-# Sections
+## Xigt Data
 
 * [Data Model](Data Model)
+* [Alignment Expressions](Alignment Expressions)
+* [Basic Schema](Basic Schema)
+* [Schema Extensions](Schema Extensions)
 
-The documentation here is very sparse. See The [README](../tree/master/README.md) and [examples](../tree/master/examples/) for more information.
+## Xigt API
 
-* [Alignment Expressions](AlignmentExpressions)
+* [Reading/Writing Xigt Corpora](Reading And Writing Xigt Corpora)
+* [Xigt Objects](Xigt Objects)
+* [Importing From Other Formats](Importing From Other Formats)
+* [Exporting To Other Formats](Exporting To Other Formats)
+
+## Tutorials
+
+* [Running Statistics Over A Xigt Corpus](Running Statistics Over A Xigt Corpus)
+
+## See Also...
+
+* The [README](../tree/master/README.md)
+* Some [examples](../tree/master/examples/)
+* A [Xigt Editor](https://github.com/glenn-slayden/igt-editor) for Windows
+
