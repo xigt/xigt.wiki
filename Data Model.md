@@ -10,23 +10,42 @@ contains a list of [tier](#tier) elements, each of which, in turn,
 contains a list of [item](#item) elements.
 
 <table>
-  <tr><th>xigt-corpus</th></tr>
-  <tr><td>
-    <table>
-      <tr><th>igt</th></tr>
-      <tr><td>
-        <table>
-          <tr><th>tier</th></tr>
-          <tr><td>
-            <table><tr><th>item</th></tr></table>
-            <table><tr><th>item...</th></tr></table>
-          </td></tr>
-        </table>
-        <table><tr><th>tier...</th></tr></table>
-      </td></tr>
-    </table>
-    <table><tr><th>igt...</th></tr></table>
-  </td></tr>
+<caption>The four-level data model: block diagram and XML serialization</caption>
+<tr><td>
+  <table>
+    <tr><th>xigt-corpus</th></tr>
+    <tr><td>
+      <table>
+        <tr><th>igt</th></tr>
+        <tr><td>
+          <table>
+            <tr><th>tier</th></tr>
+            <tr><td>
+              <table><tr><th>item</th></tr></table>
+              <table><tr><th>...</th></tr></table>
+            </td></tr>
+          </table>
+          <table><tr><th>...</th></tr></table>
+        </td></tr>
+      </table>
+      <table><tr><th>...</th></tr></table>
+    </td></tr>
+  </table>
+</td>
+<td>
+  <pre class="code" lang="xml">
+&lt;xigt-corpus&gt;
+  &lt;igt&gt;
+    &lt;tier&gt;
+      &lt;item/&gt;
+      ...
+    &lt;/tier&gt;
+    ...
+  &lt;/igt&gt;
+  ...
+&lt;/xigt-corpus&gt;
+</pre>
+</td></tr>
 </table>
 
 Furthermore, the [xigt-corpus](#xigt-corpus), [igt](#igt), and
@@ -34,25 +53,46 @@ Furthermore, the [xigt-corpus](#xigt-corpus), [igt](#igt), and
 [metadata](#metadata) elements before their respective lists of data.
 
 <table>
-  <tr><th>xigt-corpus</th></tr>
-  <tr><td>
-    <table><tr><th>metadata...</th></tr></table>
-    <table>
-      <tr><th>igt</th></tr>
-      <tr><td>
-        <table><tr><th>metadata...</th></tr></table>
-        <table>
-          <tr><th colspan="5">tier</th></tr>
-          <tr><td>
-            <table><tr><th>metadata...</th></tr></table>
-            <table><tr><th>item...</th></tr></table>
-          </td></tr>
-        </table>
-        <table><tr><th>tier...</th></tr></table>
-      </td></tr>
-    </table>
-    <table><tr><th>igt...</th></tr></table>
-  </td></tr>
+<caption>The data model with optional metadata: block
+ diagram and XML serialization</caption>
+<tr><td>
+  <table>
+    <tr><th>xigt-corpus</th></tr>
+    <tr><td>
+      <table><tr><th>metadata...</th></tr></table>
+      <table>
+        <tr><th>igt</th></tr>
+        <tr><td>
+          <table><tr><th>metadata...</th></tr></table>
+          <table>
+            <tr><th colspan="5">tier</th></tr>
+            <tr><td>
+              <table><tr><th>metadata...</th></tr></table>
+              <table><tr><th>item...</th></tr></table>
+            </td></tr>
+          </table>
+          <table><tr><th>...</th></tr></table>
+        </td></tr>
+      </table>
+      <table><tr><th>...</th></tr></table>
+    </td></tr>
+  </table>
+</td><td>
+  <pre class="code" lang="xml">
+&lt;xigt-corpus&gt;
+  &lt;metadata/&gt;...
+  &lt;igt&gt;
+    &lt;metadata/&gt;...
+    &lt;tier&gt;
+      &lt;metadata/&gt;...
+      &lt;item/&gt;...
+    &lt;/tier&gt;
+    ...
+  &lt;/igt&gt;
+  ...
+&lt;/xigt-corpus&gt;
+  </pre>
+</td></tr>
 </table>
 
 Unlike some other data models of IGT, Xigt does not use element nesting
@@ -149,7 +189,7 @@ alignment expressions.
 | attribute | occurrence | value |
 | --------- | ---------- | ----- |
 | `id` | suggested; required for the tier to be the target of alignment | [Id](#id) |
-* `type` | suggested | Defined by the schema |
+| `type` | suggested | Defined by the schema |
 
 **Reference Attributes:**
 
