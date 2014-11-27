@@ -1,12 +1,12 @@
 # Definitions in the Basic Schema
 
-The basic (i.e. non-extended) Xigt schema contains useful defaults for
-common kinds of IGT instances. It defines the basic
-[tier types](#tiertypes) and [metadata types](#metadata).
+The [basic (i.e. non-extended) Xigt schema](../master/schema/xigt.rnc)
+contains useful defaults for common kinds of IGT instances. It defines
+the basic [tier types](#tiertypes) and [metadata types](#metadata).
 
-## Tier types
+# Tier types
 
-### phrases
+## phrases
 
 ```xml
 <tier id="..." type="phrases">...</tier>
@@ -47,7 +47,7 @@ With optional item types:
 </tier>
 ```
 
-### words
+## words
 
 ```xml
 <tier id="..." type="words">...</tier>
@@ -92,7 +92,7 @@ the phrase explicit):
 </tier>
 ```
 
-### morphemes
+## morphemes
 
 ```xml
 <tier id="..." type="morphemes">...</tier>
@@ -142,7 +142,7 @@ explicit content so there's a hyphen to show the direction of attachment
 </tier>
 ```
 
-### glosses
+## glosses
 
 ```xml
 <tier id="..." type="glosses">...</tier>
@@ -201,7 +201,7 @@ In the example above, one may choose to select item types, such as:
 ```
 
 
-### translations
+## translations
 
 ```xml
 <tier id="..." type="translations">...</tier>
@@ -230,16 +230,16 @@ None.
 </tier>
 ```
 
-## Metadata
+# Metadata
 
 `xigt-meta`
 
-### language
+## language
 
-### date
+## date
 
-### author
+## author
 
-### source
+## source
 
-### comment
+## comment

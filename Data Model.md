@@ -104,9 +104,9 @@ do not use XML's `ID` and `IDREF` to establish the link, but instead use
 expressions, these references can select more than one target element,
 or can select parts of an element.
 
-## Xigt Elements
+# Xigt Elements
 
-### xigt-corpus
+## xigt-corpus
 
 ```xml
 <xigt-corpus>...</xigt-corpus>
@@ -134,7 +134,7 @@ elements.
 | --------- | ---------- | ----- |
 | `alignment-method` | optional | "gold" &#124; "vetted" &#124; "auto" |
 
-### igt
+## igt
 
 ```xml
 <igt id="...">...</igt>
@@ -158,7 +158,7 @@ relevant to the instance.
 | `id` | suggested | [Id](#id) |
 | `type` | optional | Defined by the schema |
 
-### tier
+## tier
 
 ```xml
 <tier id="..." type="...">...</tier>
@@ -199,7 +199,7 @@ alignment expressions.
 | `content` | optional | [Ref](#ref) |
 | `segmentation` | optional | [Ref](#ref) |
 
-### item
+## item
 
 ```xml
 <item id="...">...</item>
@@ -228,26 +228,172 @@ Text (optional)
 | `content` | optional | [AlgnExpr](#algnexpr) |
 | `segmentation` | optional | [AlgnExpr](#algnexpr) |
 
-### metadata
+## metadata
 
 (To be added.)
 
-## Xigt Reference Attributes
+# Xigt Reference Attributes
 
 Reference attributes in Xigt are used to specify alignments between
 data. [Tier](#tier) elements use them to select one other tier (the
 tier that it annotates), while [item](#item) elements generally use
 [alignment expressions](Alignment Expressions) to do complex (or
-not-so-complex) alignments. All Xigt documents allow three kinds of
-reference attributes: [alignment](#alignment), [content](#content), and
-[segmentation](#segmentation). Xigt extensions may define new reference
-attributes, or may cause some tiers/items to disallow others.
+not-so-complex) alignments with other items. All Xigt documents allow
+three kinds of reference attributes: [alignment](#alignment),
+[content](#content), and [segmentation](#segmentation). Xigt extensions
+may define new reference attributes, or may cause some tiers/items to
+disallow others.
 
-### Reference Attribute Value Types
+Let me repeat that: [tier](#tier) elements use reference attributes to
+refer to other tiers, while [item](#item) elements use them to refer to
+other items. Xigt thus has a constraint to enforce this:
 
-#### Id
+> If an item in tier `a` refers to an item in tier `b` using the
+> reference attribute R, then tier `a` must refer to tier `b` using
+> reference attribute R.
 
-An [Id](#id) reference attribute value is a string following this regular
+Put another way, when a tier uses a reference attribute to refer to
+another tier, items in he referred tier become available for reference
+by items in the referring tier when using the same reference attribute.
+It may help to look at an XML example.
+
+This is valid:
+
+```xml
+<tier id="a">
+  <item id="a1"/>
+</tier>
+<tier id="b" alignment="a">
+  <item id="b1" alignment="a1"/>
+</tier>
+```
+
+Tier `b` aligns to tier `a`, so the item `b1` is allowed to align to
+item `a1`. The following is not valid:
+
+```xml
+<tier id="a">
+  <item id="a1"/>
+</tier>
+<tier id="b">
+  <item id="b1" alignment="a1"/>
+</tier>
+```
+
+Here, the item `b1` aligns to item `a1`, but tier `b` did not align to
+tier `a`, so it is an invalid reference. Note that the following is also
+invalid:
+
+```xml
+<tier id="a">
+  <item id="a1"/>
+</tier>
+<tier id="b" content="a">
+  <item id="b1" alignment="a1"/>
+</tier>
+```
+
+In this case, tier `b` *does* refer to tier `a`, but it does so using
+the `content` attribute. Because item `b1` doesn't refer to item `a1`
+with the same reference attribute, this is an invalid reference.
+
+## Id Attributes
+
+In order for the reference attributes to work, elements that are the
+target of a reference must establish an identifier with the [`id`
+attribute](#idattribute). The `id` attribute may appear on any Xigt
+element, but is generally only the target of reference on [tier](#tier)
+and [item](#item) elements. Identifiers must follow the [Id](#id)
+format.
+
+## Reference Attribute Types
+
+Only the following three attributes are given an interpretation in the
+core Xigt format, but extensions can allow additional types.
+
+### alignment
+
+```xml
+<tier type="morphemes" id="m">
+  <item id="m1">perro</item>
+</tier>
+<tier type="glosses" id="g" alignment="m">
+  <item id="g1" alignment="m1">dog</item>
+</tier>
+```
+
+The [alignment](#alignment) attribute aligns data or annotations with
+other data, such as for aligning an English gloss gram "dog" with a
+Spanish morpheme token "perro". In Xigt, [tiers](#tier) and
+[items](#item) with [`id` attributes](#idattribute) may be aligned
+explicitly. The [alignment](#alignment) attribute is the most important
+reference attribute in Xigt, as it is the primary way to relate the data
+"interlinearly".
+
+The [alignment](#alignment) reference attribute can co-occur with the
+[content](#content) reference attribute, but not the
+[segmentation](#segmentation) reference attribute.
+
+### content
+
+```xml
+<tier type="words" id="w">
+  <item id="w1">baixou</item>
+</tier>
+<tier type="morphemes" id="m" alignment="w" content="w">
+  <item id="m1" alignment="w1[0:3]" content="w1[0:3]"/>
+  <item id="m2" alignment="w1[4:6]" content="w1[4:6]"/>
+</tier>
+```
+
+The [content](#content) attribute uses
+[alignment expressions](Alignment Expressions) to select the content of
+[item](#item) elements from other items. In the example above, the
+morphemes tier has two morphemes for the single word "baixou". Rather
+than write out the content of the morphemes "bai" and "xou", the content
+is taken directly from the words item. The [alignment](#alignment)
+attribute shows that the morphemes are a kind of annotation of the word.
+While this example is a bit contrived (the [segmentation](#segmentation)
+attribute is much more appropriate for these cases), it is useful to
+show the difference between [content](#content) and
+[alignment](#alignment): where an item represents an annotation,
+[alignment](#alignment) selects the target of the annotation, while
+content selects the form (or label) of the annotation.
+
+The [content](#content) attribute is perhaps most relevant when doing
+[standoff annotation](Standoff Annotation In Xigt), where the target and
+content of annotation come from difference sources.
+
+The [content](#content) reference attribute can co-occur with the
+[alignment](#alignment) reference attribute, but not the
+[segmentation](#segmentation) reference attribute.
+
+### segmentation
+
+```xml
+<tier type="words" id="w">
+  <item id="w1">baixou</item>
+</tier>
+<tier type="morphemes" id="m" segmentation="w">
+  <item id="m1" segmentation="w1[0:3]"/>
+  <item id="m2" segmentation="w1[4:6]"/>
+</tier>
+```
+
+It is fairly common for a tier to simply provide a segmentation or
+tokenization of a previous tier, such as words from phrases or morphemes
+from words, so as a convenience the [segmentation](#segmentation)
+attribute both selects content and aligns to its source.
+
+The [segmentation](#segmentation) reference attribute cannot co-occur
+with the [alignment](#alignment) or [content](#content) reference
+attributes.
+
+## Reference Attribute Value Types
+
+### Id
+
+An [Id](#id) attribute value is a string following this regular
 expression:
 
 ```perl
@@ -256,7 +402,7 @@ expression:
 
 Some examples include `x`, `x1`, `Ex15`, and `x-1-b`.
 
-#### Ref
+### Ref
 
 [Ref](#ref) reference attribute values have the same form as [Ids](#id):
 
@@ -264,14 +410,21 @@ Some examples include `x`, `x1`, `Ex15`, and `x-1-b`.
 /[A-Za-z][-.\w]*/
 ```
 
-#### AlgnExpr
+### AlgnExpr
 
 The [AlgnExpr](#algnexpr) reference attribute value describes valid
 [alignment expressions](Alignment Expressions):
 
 ```perl
-/[A-Za-z][-.\w]*(\[\d+:\d+([,+]\d+:\d+)*\])?([,+][A-Za-z][-.\w]*  (\[\d+:\d+([,+]\d+:\d+)*\])?)*/
+/[A-Za-z][-.\w]*(\[\d+:\d+([,+]\d+:\d+)*\])?([,+][A-Za-z][-.\w]*(\[\d+:\d+([,+]\d+:\d+)*\])?)*/
 ```
 
+The regular expression is rather difficult for a human to parse, so to
+put it (somewhat) more simply, an AlgnExpr reference attribute value
+contains selections which consist of an [Id](#id) and an optional span
+list within square brackets. Each span is a numeric range, encoded
+using two 0-based indices joined with a colon. Both selections and spans
+can be joined with operators `+` or `,`.
+
 AlgnExpr values may be as simple as a [Ref](#ref) (e.g. `x3`), or it
-could be much more nuanced (e.g. `x3[0:5+7:9],x5,x6[0:3]`).
+could be much more nuanced (e.g. `x3[0:5+7:9],x5+x6[0:3]`).
