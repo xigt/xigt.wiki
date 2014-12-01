@@ -27,6 +27,10 @@ The main features of Xigt are:
 * [Importing From Other Formats](Importing From Other Formats)
 * [Exporting To Other Formats](Exporting To Other Formats)
 
+## Theoretical Concerns
+
+* [Properties of IGT Alignment Structures](IGT Structural Properties)
+
 ## Tutorials
 
 * [Running Statistics Over A Xigt Corpus](Running Statistics Over A Xigt Corpus)
