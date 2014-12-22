@@ -230,7 +230,72 @@ Text (optional)
 
 ## metadata
 
-(To be added.)
+```xml
+<metadata id="...">...</metadata>
+<metadata ref="..." />
+```
+
+A [metadata](#metadata) element contains information about the data that
+shares the element's scope. For instance, metadata specified
+on an [igt](#igt) element is applicable to the igt element and its
+descendants, but not to other igt elements. While metadata has scope over
+elements and their descendants, it is not inherited by them. For example,
+if a [xigt-corpus](#xigt-corpus) has metadata to encode the source document
+that the IGT instances come from, an igt element in that corpus does
+not have that source on its own metadata set, but instead it belongs to a
+corpus that has the metadata. This property allows the same kind of
+metadata to be specified more than once (e.g. a corpus comprised of multiple
+sources), as later specifications don't override or clear previous
+specifications. If one has multiple metadata of the same type at the corpus
+level but wants to be more specific at a lower level, the lower level can
+use a `ref` attribute to select a metadata set defined at the corpus level.
+
+The content of Metadata, unlike other kinds of Xigt data, is unconstrained,
+as long as some schema allows it. As with [tiers](#tier), a `type` attribute
+selects what form the content may take. Xigt's [basic
+schema](Basic Schema#metadata) defines the `xigt-meta` type, which allows a
+small set of `meta` elements for encoding language, source, date, author, or
+comments. For example:
+
+```xml
+<xigt-corpus>
+  <metadata type="xigt-meta" id="md1">
+    <meta type="source">Borthen, Kaja. Norwegian Bare Singulars. 2003.</meta>
+  </metadata>
+  ...
+</xigt-corpus>
+```
+
+Other kinds of metadata may be embedded, with an appropriate schema extension,
+such as [OLAC metadata](http://www.language-archives.org/OLAC/metadata.html),
+as shown below:
+
+```xml
+<xigt-corpus>
+  <metadata type="olac" id="md1">
+    <olac:olac xmlns:olac="http://www.language-archives.org/OLAC/1.1/"
+     xmlns="http://purl.org/dc/elements/1.1/"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/ 
+        http://www.language-archives.org/OLAC/1.1/olac.xsd">
+      <creator>Hrafnbjargarson, Gunnar Hrafn</creator>
+      <date>2004</date>
+      <title>Person meets case: Restrictions on nominative objects in Icelandic</title>
+    </olac:olac>
+  </metadata>
+  ...
+</xigt-corpus>
+```
+
+**Contains:**
+(Determined by the `type` attribute)
+
+**Local Attributes:**
+
+| attribute | occurrence | value |
+| --------- | ---------- | ----- |
+| `id` | suggested; required for the metadata to be referenced by descendant elements | [Id](#id) |
+| `type` | required | Defined by the schema |
 
 # Xigt Reference Attributes
 
