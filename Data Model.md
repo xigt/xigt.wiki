@@ -287,8 +287,11 @@ as shown below:
 </xigt-corpus>
 ```
 
+If an element references previously defined metadata, no attributes besides `ref`
+are allowed, and neither are element contents.
+
 **Contains:**
-(Determined by the `type` attribute)
+(Determined by the `type` attribute, or nothing if the `ref` attribute is used)
 
 **Local Attributes:**
 
@@ -296,6 +299,12 @@ as shown below:
 | --------- | ---------- | ----- |
 | `id` | suggested; required for the metadata to be referenced by descendant elements | [Id](#id) |
 | `type` | required | Defined by the schema |
+
+or
+
+| attribute | occurrence | value |
+| --------- | ---------- | ----- |
+| `ref` | required | [Ref](#ref) |
 
 # Xigt Reference Attributes
 
