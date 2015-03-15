@@ -15,17 +15,20 @@ The main features of Xigt are:
 
 ## Xigt Data
 
-* [Data Model](Data Model)
+* [Data Model and XML Format](Data Model)
 * [Alignment Expressions](Alignment Expressions)
 * [Basic Schema](Basic Schema)
 * [Schema Extensions](Schema Extensions)
+* [Alternative Formats](Alternative Formats)
 
-## Xigt API
+## API Reference
 
-* [Reading/Writing Xigt Corpora](Reading And Writing Xigt Corpora)
-* [Xigt Objects](Xigt Objects)
-* [Importing From Other Formats](Importing From Other Formats)
-* [Exporting To Other Formats](Exporting To Other Formats)
+* [`xigt.codecs` - Reading And Writing Xigt Corpora](api/xigt.codecs)
+* [`xigt.model` - Working with data structures](api/xigt.model)
+* [`xigt.ref` - Working with references](api/xigt.ref)
+* [`xigt.query` - Functions for querying data](api/xigt.query)
+* [`xigt.importers` - Importing From Other Formats](api/xigt.importers)
+* [`xigt.exporters` - Exporting To Other Formats](api/xigt.exporters)
 
 ## Theoretical Concerns
 
