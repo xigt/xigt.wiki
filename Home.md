@@ -23,12 +23,12 @@ The main features of Xigt are:
 
 ## API Reference
 
-* [`xigt.codecs` - Reading And Writing Xigt Corpora](api/xigt.codecs)
-* [`xigt.model` - Working with data structures](api/xigt.model)
-* [`xigt.ref` - Working with references](api/xigt.ref)
-* [`xigt.query` - Functions for querying data](api/xigt.query)
-* [`xigt.importers` - Importing From Other Formats](api/xigt.importers)
-* [`xigt.exporters` - Exporting To Other Formats](api/xigt.exporters)
+* [`xigt.codecs` - Reading And Writing Xigt Corpora](xigt.codecs)
+* [`xigt.model` - Working with data structures](xigt.model)
+* [`xigt.ref` - Working with references](xigt.ref)
+* [`xigt.query` - Functions for querying data](xigt.query)
+* [`xigt.importers` - Importing From Other Formats](xigt.importers)
+* [`xigt.exporters` - Exporting To Other Formats](xigt.exporters)
 
 ## Theoretical Concerns
 
