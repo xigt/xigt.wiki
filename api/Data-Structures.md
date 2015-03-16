@@ -85,6 +85,13 @@ Igt.**attributes**
 
 ##### Methods
 
+<a name="Igt_get_item" href="Data-Structures#Igt_get_item">#</a>
+Igt.**get_item**(_item_id_, _default=None_)
+
+Return the [Item](#item) in the [Igt](#igt) whose [id](#attributebearer_id) is
+_item_id_. Since all Items must have a unique id within the Igt, they can be
+indexed at the Igt-level.
+
 <a name="Igt_get" href="Data-Structures#Igt_get">#</a>
 Igt.**get**(_obj_id_, _default=None_)
 <br/>&emsp;&emsp;(see [Container.get](#container_get))
@@ -117,7 +124,7 @@ Igt.**get_attribute**(_key_, _default=None_, _inherit=False_)
 [ReferenceAttributeBearer](#referenceattributebearer),
 [MetadataBearer](#metadatabearer))
 
-**Tier**(_id=None_, _type=None_, _alignment=None_, _segmentation=None_, _content=None_, _attributes=None_, _metadata=None_, _items=None_, _igt=None_)
+**Tier**(_id=None_, _type=None_, _alignment=None_, _content=None_, _segmentation=None_, _attributes=None_, _metadata=None_, _items=None_, _igt=None_)
 
 ##### Members and Properties
 
@@ -168,7 +175,7 @@ Tier.**get_attribute**(_key_, _default=None_, _inherit=False_)
 ([AttributeBearer](#attributebearer),
 [ReferenceAttributeBearer](#referenceattributebearer))
 
-**Item**(_id=None_, _type=None_, _alignment=None_, _segmentation=None_, _content=None_, _attributes=None_, _text=None_, _tier=None_)
+**Item**(_id=None_, _type=None_, _alignment=None_, _content=None_, _segmentation=None_, _attributes=None_, _text=None_, _tier=None_)
 
 ##### Members and Properties
 
@@ -188,6 +195,26 @@ Item.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
+
+<a name="Item_value" href="Data-Structures#Item_value">#</a>
+Item.**value**(_refattrs=('content', 'segmentation')_)
+
+Return the value of the [Item](#item), which is defined as follows:
+
+    1. Return the Item's [text](#item_text), if specified
+    2. Otherwise, return the resolved value of the first reference attribute
+       _refattr_ (from _refattrs_) that is specified on the Item.
+
+By default, in the absence of [text](#item_text), this method first tries to
+resolve the 'content' reference attribute, and then the 'segmentation'
+reference attribute.
+
+Reference attribute resolution is done by [resolve_ref()](#item_resolve_ref).
+
+<a name="Item_resolve_ref" href="Data-Structures#Item_resolve_ref">#</a>
+Item.**value**(_refattr_)
+
+Resolve the reference attribute _refattr_ and return the result.
 
 <a name="Item_get_attribute" href="Data-Structures#Item_get_attribute">#</a>
 Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
