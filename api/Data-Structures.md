@@ -29,37 +29,37 @@ XigtCorpus.**igts**
 
 <a name="XigtCorpus_id" href="Data-Structures#XigtCorpus_id">#</a>
 XigtCorpus.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="XigtCorpus_attributes" href="Data-Structures#XigtCorpus_attributes">#</a>
 XigtCorpus.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
 
 ##### Methods
 
 <a name="XigtCorpus_get" href="Data-Structures#XigtCorpus_get">#</a>
 XigtCorpus.**get**(_obj_id_, _default=None_)
-<br/>&emsp;&emsp;(see [Container.get](#container_get))
+<br/>&emsp;&emsp;(see [Container.get](#Container_get))
 
 <a name="XigtCorpus_append" href="Data-Structures#XigtCorpus_append">#</a>
 XigtCorpus.**append**(_obj_)
-<br/>&emsp;&emsp;(see [Container.append](#container_append))
+<br/>&emsp;&emsp;(see [Container.append](#Container_append))
 
 <a name="XigtCorpus_insert" href="Data-Structures#XigtCorpus_insert">#</a>
 XigtCorpus.**insert**(_i_, _obj_)
-<br/>&emsp;&emsp;(see [Container.insert](#container_insert))
+<br/>&emsp;&emsp;(see [Container.insert](#Container_insert))
 
 <a name="XigtCorpus_extend" href="Data-Structures#XigtCorpus_extend">#</a>
 XigtCorpus.**extend**(_objs_)
-<br/>&emsp;&emsp;(see [Container.extend](#container_extend))
+<br/>&emsp;&emsp;(see [Container.extend](#Container_extend))
 
 <a name="XigtCorpus_clear" href="Data-Structures#XigtCorpus_clear">#</a>
 XigtCorpus.**clear**()
-<br/>&emsp;&emsp;(see [Container.clear](#container_clear))
+<br/>&emsp;&emsp;(see [Container.clear](#Container_clear))
 
 <a name="XigtCorpus_get_attribute" href="Data-Structures#XigtCorpus_get_attribute">#</a>
 XigtCorpus.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ### Igt
@@ -77,44 +77,44 @@ Igt.**tiers**
 
 <a name="Igt_id" href="Data-Structures#Igt_id">#</a>
 Igt.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="Igt_attributes" href="Data-Structures#Igt_attributes">#</a>
 Igt.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
 
 ##### Methods
 
 <a name="Igt_get_item" href="Data-Structures#Igt_get_item">#</a>
 Igt.**get_item**(_item_id_, _default=None_)
 
-Return the [Item](#item) in the [Igt](#igt) whose [id](#attributebearer_id) is
+Return the [Item](#item) in the [Igt](#igt) whose [id](#AttributeBearer_id) is
 _item_id_. Since all Items must have a unique id within the Igt, they can be
 indexed at the Igt-level.
 
 <a name="Igt_get" href="Data-Structures#Igt_get">#</a>
 Igt.**get**(_obj_id_, _default=None_)
-<br/>&emsp;&emsp;(see [Container.get](#container_get))
+<br/>&emsp;&emsp;(see [Container.get](#Container_get))
 
 <a name="Igt_append" href="Data-Structures#Igt_append">#</a>
 Igt.**append**(_obj_)
-<br/>&emsp;&emsp;(see [Container.append](#container_append))
+<br/>&emsp;&emsp;(see [Container.append](#Container_append))
 
 <a name="Igt_insert" href="Data-Structures#Igt_insert">#</a>
 Igt.**insert**(_i_, _obj_)
-<br/>&emsp;&emsp;(see [Container.insert](#container_insert))
+<br/>&emsp;&emsp;(see [Container.insert](#Container_insert))
 
 <a name="Igt_extend" href="Data-Structures#Igt_extend">#</a>
 Igt.**extend**(_objs_)
-<br/>&emsp;&emsp;(see [Container.extend](#container_extend))
+<br/>&emsp;&emsp;(see [Container.extend](#Container_extend))
 
 <a name="Igt_clear" href="Data-Structures#Igt_clear">#</a>
 Igt.**clear**()
-<br/>&emsp;&emsp;(see [Container.clear](#container_clear))
+<br/>&emsp;&emsp;(see [Container.clear](#Container_clear))
 
 <a name="Igt_get_attribute" href="Data-Structures#Igt_get_attribute">#</a>
 Igt.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ### Tier
@@ -133,41 +133,53 @@ Tier.**items**
 
 <a name="Tier_id" href="Data-Structures#Tier_id">#</a>
 Tier.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="Tier_type" href="Data-Structures#Tier_type">#</a>
 Tier.**type**
-<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
+<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#AttributeBearer_type))
 
 <a name="Tier_attributes" href="Data-Structures#Tier_attributes">#</a>
 Tier.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
+
+<a name="Tier_alignment" href="Data-Structures#Tier_alignment">#</a>
+Tier.**alignment**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**alignment**](#ReferenceAttributeBearer_alignment))
+
+<a name="Tier_content" href="Data-Structures#Tier_content">#</a>
+Tier.**content**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**content**](#ReferenceAttributeBearer_content))
+
+<a name="Tier_segmentation" href="Data-Structures#Tier_segmentation">#</a>
+Tier.**segmentation**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**segmentation**](#ReferenceAttributeBearer_segmentation))
 
 ##### Methods
 
 <a name="Tier_get" href="Data-Structures#Tier_get">#</a>
 Tier.**get**(_obj_id_, _default=None_)
-<br/>&emsp;&emsp;(see [Container.get](#container_get))
+<br/>&emsp;&emsp;(see [Container.get](#Container_get))
 
 <a name="Tier_append" href="Data-Structures#Tier_append">#</a>
 Tier.**append**(_obj_)
-<br/>&emsp;&emsp;(see [Container.append](#container_append))
+<br/>&emsp;&emsp;(see [Container.append](#Container_append))
 
 <a name="Tier_insert" href="Data-Structures#Tier_insert">#</a>
 Tier.**insert**(_i_, _obj_)
-<br/>&emsp;&emsp;(see [Container.insert](#container_insert))
+<br/>&emsp;&emsp;(see [Container.insert](#Container_insert))
 
 <a name="Tier_extend" href="Data-Structures#Tier_extend">#</a>
 Tier.**extend**(_objs_)
-<br/>&emsp;&emsp;(see [Container.extend](#container_extend))
+<br/>&emsp;&emsp;(see [Container.extend](#Container_extend))
 
 <a name="Tier_clear" href="Data-Structures#Tier_clear">#</a>
 Tier.**clear**()
-<br/>&emsp;&emsp;(see [Container.clear](#container_clear))
+<br/>&emsp;&emsp;(see [Container.clear](#Container_clear))
 
 <a name="Tier_get_attribute" href="Data-Structures#Tier_get_attribute">#</a>
 Tier.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ### Item
@@ -184,15 +196,27 @@ Item.**text**
 
 <a name="Item_id" href="Data-Structures#Item_id">#</a>
 Item.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="Item_type" href="Data-Structures#Item_type">#</a>
 Item.**type**
-<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
+<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#AttributeBearer_type))
 
 <a name="Item_attributes" href="Data-Structures#Item_attributes">#</a>
 Item.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
+
+<a name="Item_alignment" href="Data-Structures#Item_alignment">#</a>
+Item.**alignment**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**alignment**](#ReferenceAttributeBearer_alignment))
+
+<a name="Item_content" href="Data-Structures#Item_content">#</a>
+Item.**content**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**content**](#ReferenceAttributeBearer_content))
+
+<a name="Item_segmentation" href="Data-Structures#Item_segmentation">#</a>
+Item.**segmentation**
+<br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**segmentation**](#ReferenceAttributeBearer_segmentation))
 
 ##### Methods
 
@@ -201,9 +225,9 @@ Item.**value**(_refattrs=('content', 'segmentation')_)
 
 Return the value of the [Item](#item), which is defined as follows:
 
-    1. Return the Item's [text](#item_text), if specified
-    2. Otherwise, return the resolved value of the first reference attribute
-       _refattr_ (from _refattrs_) that is specified on the Item.
+1. Return the Item's [text](#item_text), if specified
+2. Otherwise, return the resolved value of the first reference attribute
+   _refattr_ (from _refattrs_) that is specified on the Item.
 
 By default, in the absence of [text](#item_text), this method first tries to
 resolve the 'content' reference attribute, and then the 'segmentation'
@@ -218,7 +242,7 @@ Resolve the reference attribute _refattr_ and return the result.
 
 <a name="Item_get_attribute" href="Data-Structures#Item_get_attribute">#</a>
 Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ### Metadata
@@ -230,45 +254,46 @@ Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 ##### Members and Properties
 
+<a name="Metadata_metas" href="Data-Structures#Metadata_metas">#</a>
 Metadata.**metas**
 
 <a name="Metadata_id" href="Data-Structures#Metadata_id">#</a>
 Metadata.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="Metadata_type" href="Data-Structures#Metadata_type">#</a>
 Metadata.**type**
-<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
+<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#AttributeBearer_type))
 
 <a name="Metadata_attributes" href="Data-Structures#Metadata_attributes">#</a>
 Metadata.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
 
 ##### Methods
 
 <a name="Metadata_get" href="Data-Structures#Metadata_get">#</a>
 Metadata.**get**(_obj_id_, _default=None_)
-<br/>&emsp;&emsp;(see [Container.get](#container_get))
+<br/>&emsp;&emsp;(see [Container.get](#Container_get))
 
 <a name="Metadata_append" href="Data-Structures#Metadata_append">#</a>
 Metadata.**append**(_obj_)
-<br/>&emsp;&emsp;(see [Container.append](#container_append))
+<br/>&emsp;&emsp;(see [Container.append](#Container_append))
 
 <a name="Metadata_insert" href="Data-Structures#Metadata_insert">#</a>
 Metadata.**insert**(_i_, _obj_)
-<br/>&emsp;&emsp;(see [Container.insert](#container_insert))
+<br/>&emsp;&emsp;(see [Container.insert](#Container_insert))
 
 <a name="Metadata_extend" href="Data-Structures#Metadata_extend">#</a>
 Metadata.**extend**(_objs_)
-<br/>&emsp;&emsp;(see [Container.extend](#container_extend))
+<br/>&emsp;&emsp;(see [Container.extend](#Container_extend))
 
 <a name="Metadata_clear" href="Data-Structures#Metadata_clear">#</a>
 Metadata.**clear**()
-<br/>&emsp;&emsp;(see [Container.clear](#container_clear))
+<br/>&emsp;&emsp;(see [Container.clear](#Container_clear))
 
 <a name="Metadata_get_attribute" href="Data-Structures#Metadata_get_attribute">#</a>
 Metadata.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ### Meta
@@ -279,25 +304,26 @@ Metadata.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 ##### Members and Properties
 
+<a name="Meta_text" href="Data-Structures#Meta_text">#</a>
 Meta.**text**
 
 <a name="Meta_id" href="Data-Structures#Meta_id">#</a>
 Meta.**id**
-<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
+<br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
 
 <a name="Meta_type" href="Data-Structures#Meta_type">#</a>
 Meta.**type**
-<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
+<br/>&emsp;&emsp;(see [AttributeBearer.**type**](#AttributeBearer_type))
 
 <a name="Meta_attributes" href="Data-Structures#Meta_attributes">#</a>
 Meta.**attributes**
-<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
+<br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
 
 ##### Methods
 
 <a name="Meta_get_attribute" href="Data-Structures#Meta_get_attribute">#</a>
 Meta.**get_attribute**(_key_, _default=None_, _inherit=False_)
-<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
+<br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
 
 
 ## Mixins
@@ -315,18 +341,19 @@ type hierarchy.
 
 ### Container
 
-The [Container](#container) mixin provides two internal data structures: a
-**list** and a **dictionary**. The list holds the objects contained by the
-_DS_, as in the [Igt](#igt) contained by a [XigtCorpus](#xigtcorpus). For each
-object in the list with an _id_, the dictionary maps the _id_ to the object
-itself. Note that it's possible for the list to have more objects than the
-dictionary in corpora that allow anonymous (_id_-less) objects. It is an error
-to have more than one object in the same [Container](#container) with the same
-_id_.
+The [Container](#container) mixin provides two internal data structures,
+a **list** and a **dictionary**, although they aren't directly
+accessible. The list holds the objects contained by the _DS_, as in the
+[Igt](#igt) contained by a [XigtCorpus](#xigtcorpus). For each object in
+the list with an _id_, the dictionary maps the _id_ to the object
+itself. Note that it's possible for the list to have more objects than
+the dictionary in corpora that allow anonymous (_id_-less) objects. It
+is an error to have more than one object in the same
+[Container](#container) with the same _id_.
 
 Because of the reliance on _id_, every _DS_ using the [Container](#container)
 mixin should contain objects using the [AttributeBearer](#attributebearer)
-mixin, as the latter provides the [id](#attributebearer_id) member. This is
+mixin, as the latter provides the [id](#AttributeBearer_id) member. This is
 not a problem in practice because (a) the data structures are fixed, and (b)
 every data structure uses the [AttributeBearer](#attributebearer) mixin.
 
@@ -350,7 +377,7 @@ Iterating over the _DS_ iterates over its list:
 ```
 
 Objects can be retrieved by position in the list or by _id_ (see
-[Container.get](#container_get)). An IndexError is raised for missing list
+[Container.get](#Container_get)). An IndexError is raised for missing list
 indices and a KeyError is raised for missing _id_ keys.
 
 ```python
@@ -372,8 +399,8 @@ KeyError: 'w3'
 Container.**get**(_obj_id_, _default=None_)
 
 Return the object specified by _obj_id_, which may be either a numerical index
-in the list, or an [ID](#attributebearer_id) in the dictionary. This method
-works on both because [IDs](#attributebearer_id) may not begin with a number.
+in the list, or an [ID](#AttributeBearer_id) in the dictionary. This method
+works on both because [IDs](#AttributeBearer_id) may not begin with a number.
 If there is neither an object at the _obj_id_ position in the list or with
 _obj_id_ as a key in the dictionary, the _default_ value is returned.
 
@@ -381,20 +408,20 @@ _obj_id_ as a key in the dictionary, the _default_ value is returned.
 Container.**append**(_obj_)
 
 Insert _obj_ at the end of the list. If _obj_ has an
-[ID](#attributebearer_id), the dictionary will map the ID to this object.
+[ID](#AttributeBearer_id), the dictionary will map the ID to this object.
 
 <a name="Container_insert" href="Data-Structures#Container_insert">#</a>
 Container.**insert**(_i_, _obj_)
 
 Insert _obj_ at position _i_ in the list (if _i_ is greater than the length of
-the list, it is the same as [append](#container_append)). Note that this can
+the list, it is the same as [append](#Container_append)). Note that this can
 change the list indices of other objects in the list. If _obj_ has an
-[ID](#attributebearer_id), the dictionary will map the ID to this object.
+[ID](#AttributeBearer_id), the dictionary will map the ID to this object.
 
 <a name="Container_extend" href="Data-Structures#Container_extend">#</a>
 Container.**extend**(_objs_)
 
-Iterate over _objs_ and [append](#container_append) each object.
+Iterate over _objs_ and [append](#Container_append) each object.
 
 <a name="Container_clear" href="Data-Structures#Container_clear">#</a>
 Container.**clear**()
@@ -405,8 +432,8 @@ Clear both the list and the dictionary so they are empty.
 ### AttributeBearer
 
 The [AttributeBearer](#attributebearer) mixin adds member variables for
-[id](#attributebearer_id), [type](#attributebearer_type), and general
-[attributes](#attributebearer_attributes), and defines the behavior for
+[id](#AttributeBearer_id), [type](#AttributeBearer_type), and general
+[attributes](#AttributeBearer_attributes), and defines the behavior for
 retrieving them.
 
 ##### Members and Properties
