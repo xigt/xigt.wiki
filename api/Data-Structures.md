@@ -26,37 +26,37 @@ supertypes: [Container](#container),
 
 XigtCorpus.**igts**
 
-<a href="Data-Structures#XigtCorpus_id">#</a>
+<a name="#XigtCorpus_id" href="Data-Structures#XigtCorpus_id">#</a>
 XigtCorpus.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#XigtCorpus_attributes">#</a>
+<a name="#XigtCorpus_attributes" href="Data-Structures#XigtCorpus_attributes">#</a>
 XigtCorpus.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#XigtCorpus_get">#</a>
+<a name="#XigtCorpus_get" href="Data-Structures#XigtCorpus_get">#</a>
 XigtCorpus.**get**(obj_id[, _default=None_])
 <br/>&emsp;&emsp;(see [Container.get](#container_get))
 
-<a href="Data-Structures#XigtCorpus_append">#</a>
+<a name="#XigtCorpus_append" href="Data-Structures#XigtCorpus_append">#</a>
 XigtCorpus.**append**(obj)
 <br/>&emsp;&emsp;(see [Container.append](#container_append))
 
-<a href="Data-Structures#XigtCorpus_insert">#</a>
+<a name="#XigtCorpus_insert" href="Data-Structures#XigtCorpus_insert">#</a>
 XigtCorpus.**insert**(i, obj)
 <br/>&emsp;&emsp;(see [Container.insert](#container_insert))
 
-<a href="Data-Structures#XigtCorpus_extend">#</a>
+<a name="#XigtCorpus_extend" href="Data-Structures#XigtCorpus_extend">#</a>
 XigtCorpus.**extend**(objs)
 <br/>&emsp;&emsp;(see [Container.extend](#container_extend))
 
-<a href="Data-Structures#XigtCorpus_clear">#</a>
+<a name="#XigtCorpus_clear" href="Data-Structures#XigtCorpus_clear">#</a>
 XigtCorpus.**clear**()
 <br/>&emsp;&emsp;(see [Container.clear](#container_clear))
 
-<a href="Data-Structures#XigtCorpus_get_attribute">#</a>
+<a name="#XigtCorpus_get_attribute" href="Data-Structures#XigtCorpus_get_attribute">#</a>
 XigtCorpus.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -73,37 +73,37 @@ XigtCorpus.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 Igt.**tiers**
 
-<a href="Data-Structures#Igt_id">#</a>
+<a name="#Igt_id" href="Data-Structures#Igt_id">#</a>
 Igt.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#Igt_attributes">#</a>
+<a name="#Igt_attributes" href="Data-Structures#Igt_attributes">#</a>
 Igt.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#Igt_get">#</a>
+<a name="#Igt_get" href="Data-Structures#Igt_get">#</a>
 Igt.**get**(obj_id[, _default=None_])
 <br/>&emsp;&emsp;(see [Container.get](#container_get))
 
-<a href="Data-Structures#Igt_append">#</a>
+<a name="#Igt_append" href="Data-Structures#Igt_append">#</a>
 Igt.**append**(obj)
 <br/>&emsp;&emsp;(see [Container.append](#container_append))
 
-<a href="Data-Structures#Igt_insert">#</a>
+<a name="#Igt_insert" href="Data-Structures#Igt_insert">#</a>
 Igt.**insert**(i, obj)
 <br/>&emsp;&emsp;(see [Container.insert](#container_insert))
 
-<a href="Data-Structures#Igt_extend">#</a>
+<a name="#Igt_extend" href="Data-Structures#Igt_extend">#</a>
 Igt.**extend**(objs)
 <br/>&emsp;&emsp;(see [Container.extend](#container_extend))
 
-<a href="Data-Structures#Igt_clear">#</a>
+<a name="#Igt_clear" href="Data-Structures#Igt_clear">#</a>
 Igt.**clear**()
 <br/>&emsp;&emsp;(see [Container.clear](#container_clear))
 
-<a href="Data-Structures#Igt_get_attribute">#</a>
+<a name="#Igt_get_attribute" href="Data-Structures#Igt_get_attribute">#</a>
 Igt.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -121,41 +121,41 @@ Igt.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 Tier.**items**
 
-<a href="Data-Structures#Tier_id">#</a>
+<a name="#Tier_id" href="Data-Structures#Tier_id">#</a>
 Tier.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#Tier_type">#</a>
+<a name="#Tier_type" href="Data-Structures#Tier_type">#</a>
 Tier.**type**
 <br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
 
-<a href="Data-Structures#Tier_attributes">#</a>
+<a name="#Tier_attributes" href="Data-Structures#Tier_attributes">#</a>
 Tier.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#Tier_get">#</a>
+<a name="#Tier_get" href="Data-Structures#Tier_get">#</a>
 Tier.**get**(obj_id[, _default=None_])
 <br/>&emsp;&emsp;(see [Container.get](#container_get))
 
-<a href="Data-Structures#Tier_append">#</a>
+<a name="#Tier_append" href="Data-Structures#Tier_append">#</a>
 Tier.**append**(obj)
 <br/>&emsp;&emsp;(see [Container.append](#container_append))
 
-<a href="Data-Structures#Tier_insert">#</a>
+<a name="#Tier_insert" href="Data-Structures#Tier_insert">#</a>
 Tier.**insert**(i, obj)
 <br/>&emsp;&emsp;(see [Container.insert](#container_insert))
 
-<a href="Data-Structures#Tier_extend">#</a>
+<a name="#Tier_extend" href="Data-Structures#Tier_extend">#</a>
 Tier.**extend**(objs)
 <br/>&emsp;&emsp;(see [Container.extend](#container_extend))
 
-<a href="Data-Structures#Tier_clear">#</a>
+<a name="#Tier_clear" href="Data-Structures#Tier_clear">#</a>
 Tier.**clear**()
 <br/>&emsp;&emsp;(see [Container.clear](#container_clear))
 
-<a href="Data-Structures#Tier_get_attribute">#</a>
+<a name="#Tier_get_attribute" href="Data-Structures#Tier_get_attribute">#</a>
 Tier.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -171,21 +171,21 @@ Tier.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 Item.**items**
 
-<a href="Data-Structures#Item_id">#</a>
+<a name="#Item_id" href="Data-Structures#Item_id">#</a>
 Item.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#Item_type">#</a>
+<a name="#Item_type" href="Data-Structures#Item_type">#</a>
 Item.**type**
 <br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
 
-<a href="Data-Structures#Item_attributes">#</a>
+<a name="#Item_attributes" href="Data-Structures#Item_attributes">#</a>
 Item.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#Item_get_attribute">#</a>
+<a name="#Item_get_attribute" href="Data-Structures#Item_get_attribute">#</a>
 Item.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -201,41 +201,41 @@ Item.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 Metadata.**metas**
 
-<a href="Data-Structures#Metadata_id">#</a>
+<a name="#Metadata_id" href="Data-Structures#Metadata_id">#</a>
 Metadata.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#Metadata_type">#</a>
+<a name="#Metadata_type" href="Data-Structures#Metadata_type">#</a>
 Metadata.**type**
 <br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
 
-<a href="Data-Structures#Metadata_attributes">#</a>
+<a name="#Metadata_attributes" href="Data-Structures#Metadata_attributes">#</a>
 Metadata.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#Metadata_get">#</a>
+<a name="#Metadata_get" href="Data-Structures#Metadata_get">#</a>
 Metadata.**get**(obj_id[, _default=None_])
 <br/>&emsp;&emsp;(see [Container.get](#container_get))
 
-<a href="Data-Structures#Metadata_append">#</a>
+<a name="#Metadata_append" href="Data-Structures#Metadata_append">#</a>
 Metadata.**append**(obj)
 <br/>&emsp;&emsp;(see [Container.append](#container_append))
 
-<a href="Data-Structures#Metadata_insert">#</a>
+<a name="#Metadata_insert" href="Data-Structures#Metadata_insert">#</a>
 Metadata.**insert**(i, obj)
 <br/>&emsp;&emsp;(see [Container.insert](#container_insert))
 
-<a href="Data-Structures#Metadata_extend">#</a>
+<a name="#Metadata_extend" href="Data-Structures#Metadata_extend">#</a>
 Metadata.**extend**(objs)
 <br/>&emsp;&emsp;(see [Container.extend](#container_extend))
 
-<a href="Data-Structures#Metadata_clear">#</a>
+<a name="#Metadata_clear" href="Data-Structures#Metadata_clear">#</a>
 Metadata.**clear**()
 <br/>&emsp;&emsp;(see [Container.clear](#container_clear))
 
-<a href="Data-Structures#Metadata_get_attribute">#</a>
+<a name="#Metadata_get_attribute" href="Data-Structures#Metadata_get_attribute">#</a>
 Metadata.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -250,21 +250,21 @@ Metadata.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 Meta.**text**
 
-<a href="Data-Structures#Meta_id">#</a>
+<a name="#Meta_id" href="Data-Structures#Meta_id">#</a>
 Meta.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#attributebearer_id))
 
-<a href="Data-Structures#Meta_type">#</a>
+<a name="#Meta_type" href="Data-Structures#Meta_type">#</a>
 Meta.**type**
 <br/>&emsp;&emsp;(see [AttributeBearer.**type**](#attributebearer_type))
 
-<a href="Data-Structures#Meta_attributes">#</a>
+<a name="#Meta_attributes" href="Data-Structures#Meta_attributes">#</a>
 Meta.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#attributebearer_attributes))
 
 ##### Methods
 
-<a href="Data-Structures#Meta_get_attribute">#</a>
+<a name="#Meta_get_attribute" href="Data-Structures#Meta_get_attribute">#</a>
 Meta.**get_attribute**(key[, _default=None_, _inherit=False_])
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#attributebearer_get_attribute))
 
@@ -274,50 +274,50 @@ Meta.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 ### Container
 
-<a href="Data-Structures#Container_get">#</a>
+<a name="#Container_get" href="Data-Structures#Container_get">#</a>
 Container.**get**(obj_id[, _default=None_])
 
-<a href="Data-Structures#Container_append">#</a>
+<a name="#Container_append" href="Data-Structures#Container_append">#</a>
 Container.**append**(obj)
 
-<a href="Data-Structures#Container_insert">#</a>
+<a name="#Container_insert" href="Data-Structures#Container_insert">#</a>
 Container.**insert**(i, obj)
 
-<a href="Data-Structures#Container_extend">#</a>
+<a name="#Container_extend" href="Data-Structures#Container_extend">#</a>
 Container.**extend**(objs)
 
-<a href="Data-Structures#Container_clear">#</a>
+<a name="#Container_clear" href="Data-Structures#Container_clear">#</a>
 Container.**clear**()
 
 
 ### AttributeBearer
 
-<a href="Data-Structures#AttributeBearer_id">#</a>
+<a name="#AttributeBearer_id" href="Data-Structures#AttributeBearer_id">#</a>
 AttributeBearer.**id**
 
-<a href="Data-Structures#AttributeBearer_type">#</a>
+<a name="#AttributeBearer_type" href="Data-Structures#AttributeBearer_type">#</a>
 AttributeBearer.**type**
 
-<a href="Data-Structures#AttributeBearer_attributes">#</a>
+<a name="#AttributeBearer_attributes" href="Data-Structures#AttributeBearer_attributes">#</a>
 AttributeBearer.**attributes**
 
-<a href="Data-Structures#AttributeBearer_get_attribute">#</a>
+<a name="#AttributeBearer_get_attribute" href="Data-Structures#AttributeBearer_get_attribute">#</a>
 AttributeBearer.**get_attribute**(key[, _default=None_, _inherit=False_])
 
 
 ### ReferenceAttributeBearer
 
-<a href="Data-Structures#ReferenceAttributeBearer_alignment">#</a>
+<a name="#ReferenceAttributeBearer_alignment" href="Data-Structures#ReferenceAttributeBearer_alignment">#</a>
 ReferenceAttributeBearer.**alignment**
 
-<a href="Data-Structures#ReferenceAttributeBearer_content">#</a>
+<a name="#ReferenceAttributeBearer_content" href="Data-Structures#ReferenceAttributeBearer_content">#</a>
 ReferenceAttributeBearer.**content**
 
-<a href="Data-Structures#ReferenceAttributeBearer_segmentation">#</a>
+<a name="#ReferenceAttributeBearer_segmentation" href="Data-Structures#ReferenceAttributeBearer_segmentation">#</a>
 ReferenceAttributeBearer.**segmentation**
 
 
 ### MetadataBearer
 
-<a href="Data-Structures#MetadataBearer_metadata">#</a>
+<a name="#MetadataBearer_metadata" href="Data-Structures#MetadataBearer_metadata">#</a>
 MetadataBearer.**metadata**
