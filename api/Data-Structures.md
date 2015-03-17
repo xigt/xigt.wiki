@@ -509,15 +509,15 @@ are equivalent:
   <th>Property access</th><th>Attribute access</th>
 </tr>
 <tr>
-  <td><code lang="python">obj.alignment</code></td>
-  <td><code lang="python">obj.attributes['alignment']</code></td>
+  <td><pre lang="python"><code>obj.alignment</code></pre></td>
+  <td><pre lang="python"><code>obj.attributes['alignment']</code></pre></td>
 </tr>
 <tr>
   <th>Property assignment</th><th>Attribute assignment</th>
 </tr>
 <tr>
-  <td><code lang="python">obj.alignment = 'a5'</code></td>
-  <td><code lang="python">obj.attributes['alignment'] = 'a5'</code></td>
+  <td><pre lang="python"><code>obj.alignment = 'a5'</code></pre></td>
+  <td><pre lang="python"><code>obj.attributes['alignment'] = 'a5'</code></pre></td>
 </tr>
 </table>
 
