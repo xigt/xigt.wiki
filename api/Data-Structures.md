@@ -37,6 +37,10 @@ XigtCorpus.**id**
 XigtCorpus.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
 
+<a name="XigtCorpus_metadata" href="Data-Structures#XigtCorpus_metadata">#</a>
+XigtCorpus.**metadata**
+<br/>&emsp;&emsp;(see [MetadataBearer.**metadata**](#MetadataBearer_metadata))
+
 ##### Methods
 
 <a name="XigtCorpus_get" href="Data-Structures#XigtCorpus_get">#</a>
@@ -86,6 +90,10 @@ Igt.**id**
 <a name="Igt_attributes" href="Data-Structures#Igt_attributes">#</a>
 Igt.**attributes**
 <br/>&emsp;&emsp;(see [AttributeBearer.**attributes**](#AttributeBearer_attributes))
+
+<a name="Igt_metadata" href="Data-Structures#Igt_metadata">#</a>
+Igt.**metadata**
+<br/>&emsp;&emsp;(see [MetadataBearer.**metadata**](#MetadataBearer_metadata))
 
 ##### Methods
 
@@ -160,6 +168,10 @@ Tier.**content**
 <a name="Tier_segmentation" href="Data-Structures#Tier_segmentation">#</a>
 Tier.**segmentation**
 <br/>&emsp;&emsp;(see [ReferenceAttributeBearer.**segmentation**](#ReferenceAttributeBearer_segmentation))
+
+<a name="Tier_metadata" href="Data-Structures#Tier_metadata">#</a>
+Tier.**metadata**
+<br/>&emsp;&emsp;(see [MetadataBearer.**metadata**](#MetadataBearer_metadata))
 
 ##### Methods
 
