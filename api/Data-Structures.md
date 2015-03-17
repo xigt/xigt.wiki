@@ -236,9 +236,18 @@ reference attribute.
 Reference attribute resolution is done by [resolve_ref()](#item_resolve_ref).
 
 <a name="Item_resolve_ref" href="Data-Structures#Item_resolve_ref">#</a>
-Item.**value**(_refattr_)
+Item.**resolve_ref**(_refattr_)
 
-Resolve the reference attribute _refattr_ and return the result.
+Resolve the reference attribute _refattr_ and return the result. This method
+uses [ref.resolve()](References#resolve) using the [Tier](#tier) referred by
+the same _refattr_ on the Tier of the current Item. It is equivalent to:
+
+```python
+ref.resolve(
+    item.attributes[refattr],
+    item.igt[item.tier.attributes[refattr]]
+)
+```
 
 <a name="Item_get_attribute" href="Data-Structures#Item_get_attribute">#</a>
 Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
@@ -341,15 +350,14 @@ type hierarchy.
 
 ### Container
 
-The [Container](#container) mixin provides two internal data structures,
-a **list** and a **dictionary**, although they aren't directly
+The [Container](#container) mixin provides two internal data structures, a
+**list** and a **dictionary**, although they aren't meant to be directly
 accessible. The list holds the objects contained by the _DS_, as in the
-[Igt](#igt) contained by a [XigtCorpus](#xigtcorpus). For each object in
-the list with an _id_, the dictionary maps the _id_ to the object
-itself. Note that it's possible for the list to have more objects than
-the dictionary in corpora that allow anonymous (_id_-less) objects. It
-is an error to have more than one object in the same
-[Container](#container) with the same _id_.
+[Igt](#igt) contained by a [XigtCorpus](#xigtcorpus). For each object in the
+list with an _id_, the dictionary maps the _id_ to the object itself. Note
+that it's possible for the list to have more objects than the dictionary in
+corpora that allow anonymous (_id_-less) objects. It is an error to have more
+than one object in the same [Container](#container) with the same _id_.
 
 Because of the reliance on _id_, every _DS_ using the [Container](#container)
 mixin should contain objects using the [AttributeBearer](#attributebearer)
@@ -421,7 +429,7 @@ change the list indices of other objects in the list. If _obj_ has an
 <a name="Container_extend" href="Data-Structures#Container_extend">#</a>
 Container.**extend**(_objs_)
 
-Iterate over _objs_ and [append](#Container_append) each object.
+[Append](#Container_append) each obj in _objs_ to the _DS_.
 
 <a name="Container_clear" href="Data-Structures#Container_clear">#</a>
 Container.**clear**()
@@ -434,26 +442,58 @@ Clear both the list and the dictionary so they are empty.
 The [AttributeBearer](#attributebearer) mixin adds member variables for
 [id](#AttributeBearer_id), [type](#AttributeBearer_type), and general
 [attributes](#AttributeBearer_attributes), and defines the behavior for
-retrieving them.
+retrieving them. While [id](#AttributeBearer_id) and
+[type](#AttributeBearer_type) are "attributes" in the XML format, they are
+considered special in the [data model ](Data-Model), so they are not part of
+the [attributes](#AttributeBearer_attributes) dictionary.
 
 ##### Members and Properties
 
 <a name="AttributeBearer_id" href="Data-Structures#AttributeBearer_id">#</a>
 AttributeBearer.**id**
 
-[ID](Data-Model#id)
+The identifier for the _DS_. Must be in the form specified by
+[Id](Data-Model#id). An id is necessary for the _DS_ to be the target of
+reference (and it is good practice to have an id for everything, even if it
+isn't the target of reference).
 
 <a name="AttributeBearer_type" href="Data-Structures#AttributeBearer_type">#</a>
 AttributeBearer.**type**
 
+The type of the _DS_. Restrictions on types may be placed in a schema.
+Generally only [Tiers](#tier) and [Items](#item) have a type specified, but
+they can be placed on any data structure. Type specifications are used to
+further constrain the _DS_ and its contents, if any. For example, an
+[Item](#item) of type `suffix` might only be allowed in a [Tier](#tier) of
+type `morphemes` (this would be a constraint on the `morphemes` tier).
+Furthermore, type specifications are used to add additional kinds of
+information, such as adding new attributes to a [Tier](#tier) or
+[Item](#item).
+
 <a name="AttributeBearer_attributes" href="Data-Structures#AttributeBearer_attributes">#</a>
 AttributeBearer.**attributes**
+
+The dictionary of attributes for the _DS_ (excluding [id](#AttributeBearer_id)
+and [type](#AttributeBearer_type)). This dictionary can be queried and
+modified as any Python dictionary, although adding `id` or `type` attributes
+will cause problems as they will clash with the [id](#AttributeBearer_id) and
+[type](#AttributeBearer_type) properties that already exist. For simple
+attribute retrieval, `X.attributes.get(key)` will work, but the provided
+[get_attribute()](#AttributeBearer_get_attribute) method allows for attribute
+inheritance from containing structures.
+
+##### Methods
 
 <a name="AttributeBearer_get_attribute" href="Data-Structures#AttributeBearer_get_attribute">#</a>
 AttributeBearer.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
+Return the value of the attribute given by _key_. If _key_ doesn't exist,
+_inherit_ is _True_, and _DS_ is contained by some data structure _P_, return
+`P.get_attribute(key, default, inherit)`. Otherwise, return _default_.
 
 ### ReferenceAttributeBearer
+
+##### Members and Properties
 
 <a name="ReferenceAttributeBearer_alignment" href="Data-Structures#ReferenceAttributeBearer_alignment">#</a>
 ReferenceAttributeBearer.**alignment**
@@ -466,6 +506,8 @@ ReferenceAttributeBearer.**segmentation**
 
 
 ### MetadataBearer
+
+##### Members and Properties
 
 <a name="MetadataBearer_metadata" href="Data-Structures#MetadataBearer_metadata">#</a>
 MetadataBearer.**metadata**
