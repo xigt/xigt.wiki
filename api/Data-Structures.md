@@ -27,6 +27,8 @@ so for convenience their details are described once in the
 <a name="XigtCorpus_igts" href="Data-Structures#XigtCorpus_igts">#</a>
 XigtCorpus.**igts**
 
+An accessor to the contained [list](#Container) of [Igts](#igt).
+
 <a name="XigtCorpus_id" href="Data-Structures#XigtCorpus_id">#</a>
 XigtCorpus.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
@@ -74,6 +76,8 @@ XigtCorpus.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 <a name="Igt_tiers" href="Data-Structures#Igt_tiers">#</a>
 Igt.**tiers**
+
+An accessor to the contained [list](#Container) of [Tiers](#tier).
 
 <a name="Igt_id" href="Data-Structures#Igt_id">#</a>
 Igt.**id**
@@ -130,6 +134,8 @@ Igt.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 <a name="Tier_items" href="Data-Structures#Tier_items">#</a>
 Tier.**items**
+
+An accessor to the contained [list](#Container) of [Items](#item).
 
 <a name="Tier_id" href="Data-Structures#Tier_id">#</a>
 Tier.**id**
@@ -194,6 +200,10 @@ Tier.**get_attribute**(_key_, _default=None_, _inherit=False_)
 <a name="Item_text" href="Data-Structures#Item_text">#</a>
 Item.**text**
 
+The text value of the Item. It can be _None_ (e.g. `<item/>`) or an empty
+string (e.g. `<item></item>`). Any non-_None_ value overrides content
+selected through a reference attribute (see [Item.value()](#Item_value)).
+
 <a name="Item_id" href="Data-Structures#Item_id">#</a>
 Item.**id**
 <br/>&emsp;&emsp;(see [AttributeBearer.**id**](#AttributeBearer_id))
@@ -225,15 +235,15 @@ Item.**value**(_refattrs=('content', 'segmentation')_)
 
 Return the value of the [Item](#item), which is defined as follows:
 
-1. Return the Item's [text](#item_text), if specified
+1. Return the Item's [text](#Item_text), if specified
 2. Otherwise, return the resolved value of the first reference attribute
    _refattr_ (from _refattrs_) that is specified on the Item.
 
-By default, in the absence of [text](#item_text), this method first tries to
+By default, in the absence of [text](#Item_text), this method first tries to
 resolve the 'content' reference attribute, and then the 'segmentation'
 reference attribute.
 
-Reference attribute resolution is done by [resolve_ref()](#item_resolve_ref).
+Reference attribute resolution is done by [resolve_ref()](#Item_resolve_ref).
 
 <a name="Item_resolve_ref" href="Data-Structures#Item_resolve_ref">#</a>
 Item.**resolve_ref**(_refattr_)
@@ -265,6 +275,8 @@ Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 <a name="Metadata_metas" href="Data-Structures#Metadata_metas">#</a>
 Metadata.**metas**
+
+An accessor to the contained [list](#Container) of [Metas](#meta).
 
 <a name="Metadata_id" href="Data-Structures#Metadata_id">#</a>
 Metadata.**id**
@@ -315,6 +327,8 @@ Metadata.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 <a name="Meta_text" href="Data-Structures#Meta_text">#</a>
 Meta.**text**
+
+The textual metadata content.
 
 <a name="Meta_id" href="Data-Structures#Meta_id">#</a>
 Meta.**id**
@@ -541,7 +555,16 @@ Return or assign the `segmentation` attribute.
 
 ### MetadataBearer
 
+Metadata are the least constrained data structures in Xigt. While the
+[Metadata](#metadata) structure must include a list of [Meta](#meta)
+structures, each [Meta](#meta) can contain just about anything. This is nice
+for allowing alternative forms of metadata (such as
+[OLAC](http://www.language-archives.org/OLAC/metadata.html)), but it also
+makes it difficult to process in a structured way.
+
 ##### Members and Properties
 
 <a name="MetadataBearer_metadata" href="Data-Structures#MetadataBearer_metadata">#</a>
 MetadataBearer.**metadata**
+
+A list of [Metadatas](#metadata).
