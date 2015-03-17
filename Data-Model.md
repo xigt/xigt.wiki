@@ -195,9 +195,9 @@ alignment expressions.
 
 | attribute | occurrence | value |
 | --------- | ---------- | ----- |
-| `alignment` | optional | [Ref](#ref) |
-| `content` | optional | [Ref](#ref) |
-| `segmentation` | optional | [Ref](#ref) |
+| `alignment` | optional | [IdRef](#idref) |
+| `content` | optional | [IdRef](#idref) |
+| `segmentation` | optional | [IdRef](#idref) |
 
 ## item
 
@@ -304,7 +304,7 @@ or
 
 | attribute | occurrence | value |
 | --------- | ---------- | ----- |
-| `ref` | required | [Ref](#ref) |
+| `ref` | required | [IdRef](#idref) |
 
 # Xigt Reference Attributes
 
@@ -476,13 +476,32 @@ expression:
 
 Some examples include `x`, `x1`, `Ex15`, and `x-1-b`.
 
-### Ref
+This is similar to XML's [ID](http://www.w3.org/TR/2000/REC-xml-20001006#id)
+type, but follows Xigt's format for identifiers.
 
-[Ref](#ref) reference attribute values have the same form as [Ids](#id):
+### IdRef
+
+[IdRef](#idref) reference attribute values have the same form as [Ids](#id):
 
 ```perl
 /[A-Za-z][-.\w]*/
 ```
+
+This is similar to XML's
+[IDREF](http://www.w3.org/TR/2000/REC-xml-20001006#idref) type, but follows
+Xigt's format for identifiers.
+
+### IdRefs
+
+[IdRefs](#idrefs) reference attribute values are a space-separated list of
+[Ids](#id):
+
+```perl
+/([a-zA-Z][-.\w]*)(\s+[a-zA-Z][-.\w]*)*/
+```
+This is similar to XML's
+[IDREFS](http://www.w3.org/TR/2000/REC-xml-20001006#idrefs) type, but follows
+Xigt's format for identifiers.
 
 ### AlgnExpr
 
@@ -500,5 +519,5 @@ list within square brackets. Each span is a numeric range, encoded
 using two 0-based indices joined with a colon. Both selections and spans
 can be joined with operators `+` or `,`.
 
-AlgnExpr values may be as simple as a [Ref](#ref) (e.g. `x3`), or it
+AlgnExpr values may be as simple as a [IdRef](#idref) (e.g. `x3`), or it
 could be much more nuanced (e.g. `x3[0:5+7:9],x5+x6[0:3]`).
