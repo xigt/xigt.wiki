@@ -493,16 +493,50 @@ _inherit_ is _True_, and _DS_ is contained by some data structure _P_, return
 
 ### ReferenceAttributeBearer
 
+Reference attributes are attributes used to refer to some other data in the
+document. While custom reference attributes can be defined, there are three
+that are part of the basic Xigt [data model](#Data-Model):
+[alignment](#ReferenceAttributeBearer_alignment),
+[content](#ReferenceAttributeBearer_content), and
+[segmentation](#ReferenceAttributeBearer_segmentation). These three are given
+property accessors for convenience, but they can also be retrieved as
+[attributes](#AttributeBearer_attributes). For example, for the
+[alignment](#ReferenceAttributeBearer_alignment) reference attribute, these
+are equivalent:
+
+<table>
+<tr>
+  <th>Property access</th><th>Attribute access</th>
+</tr>
+<tr>
+  <td><code lang="python">obj.alignment</code></td>
+  <td><code lang="python">obj.attributes['alignment']</code></td>
+</tr>
+<tr>
+  <th>Property assignment</th><th>Attribute assignment</th>
+</tr>
+<tr>
+  <td><code lang="python">obj.alignment = 'a5'</code></td>
+  <td><code lang="python">obj.attributes['alignment'] = 'a5'</code></td>
+</tr>
+</table>
+
 ##### Members and Properties
 
 <a name="ReferenceAttributeBearer_alignment" href="Data-Structures#ReferenceAttributeBearer_alignment">#</a>
 ReferenceAttributeBearer.**alignment**
 
+Return or assign the `alignment` attribute.
+
 <a name="ReferenceAttributeBearer_content" href="Data-Structures#ReferenceAttributeBearer_content">#</a>
 ReferenceAttributeBearer.**content**
 
+Return or assign the `content` attribute.
+
 <a name="ReferenceAttributeBearer_segmentation" href="Data-Structures#ReferenceAttributeBearer_segmentation">#</a>
 ReferenceAttributeBearer.**segmentation**
+
+Return or assign the `segmentation` attribute.
 
 
 ### MetadataBearer
