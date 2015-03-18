@@ -44,25 +44,10 @@ Resolve and return the content referenced by _expression_.
 in _container_. Resolution gets content, not data structures, implying that
 the targets must be [Items](Data-Structures#item).
 
-<a name="selections" href="References#selections">#</a>
-ref.**selections**(_expression_)
-
-Return the **selections** given in _expression_. A selection is a tuple of
-([id], [spans][#span]). If there are no spans (i.e. just an id) in
-_expression_, the spans in the tuple will be _None_.
-
-<a name="spans" href="References#spans">#</a>
-ref.**spans**(_expression_)
-
 <a name="targets" href="References#targets">#</a>
 ref.**targets**(_ids_, _igt_)
 
 ### String functions
-
-<a name="ids" href="References#ids">#</a>
-ref.**ids**(_expression_)
-
-Return the [Ids][id] within _expression_.
 
 <a name="expand" href="References#expand">#</a>
 ref.**expand**(_expression_)
@@ -84,32 +69,44 @@ Return a compressed expression that groups adjacent spans with the same [id].
 'a1[3:5+6:7]'
 ```
 
-<a name="selection_split" href="References#selection_split">#</a>
-ref.**selection_split**(_expression_, _keep_delimiters=True_)
+<a name="selections" href="References#selections">#</a>
+ref.**selections**(_expression_, _keep_delimiters=True_)
 
 Return the list of selections in _expression_. When _keep_delimiters_ is True,
 the delimiters between selections remain as list items.
 
 ```python
->>> ref.selection_split('a1[3:5]+a2[1:2+3:4]')
+>>> ref.selections('a1[3:5]+a2[1:2+3:4]')
 ['a1[3:5]', '+', 'a2[1:2+3:4]']
->>> ref.selection_split('a1[3:5]+a2[1:2+3:4]', keep_delimiters=False)
+>>> ref.selections('a1[3:5]+a2[1:2+3:4]', keep_delimiters=False)
 ['a1[3:5]', 'a2[1:2+3:4]']
 
 ```
 
-<a name="span_split" href="References#span_split">#</a>
-ref.**span_split**(_expression_, _keep_delimiters=True_)
+When the delimiters are kept, an equivalent expression can be formed by
+joining the result: `''.join(ref.selections(expr))`.
+
+<a name="spans" href="References#spans">#</a>
+ref.**spans**(_expression_, _keep_delimiters=True_)
 
 Return the list of spans in _expression_. When _keep_delimiters_ is True,
 the delimiters between spans remain as list items.
 
 ```python
->>> ref.span_split('a1[3:5]+a2[1:2+3:4]')
+>>> ref.spans('a1[3:5]+a2[1:2+3:4]')
 ['a1[3:5]', '+', 'a2[1:2]', '+', 'a2[3:4]']
->>> ref.span_split('a1[3:5]+a2[1:2+3:4]', keep_delimiters=False)
+>>> ref.spans('a1[3:5]+a2[1:2+3:4]', keep_delimiters=False)
 ['a1[3:5]', 'a2[1:2], 'a2[3:4]']
 
 ```
+
+When the delimiters are kept, an equivalent expression can be formed by
+joining the result: `''.join(ref.spans(expr))`.
+
+<a name="ids" href="References#ids">#</a>
+ref.**ids**(_expression_)
+
+Return the [Ids][id] within _expression_.
+
 
 [id]: Data-Structures#AttributeBearer_id

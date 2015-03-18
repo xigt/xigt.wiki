@@ -271,6 +271,14 @@ ref.resolve(
 )
 ```
 
+<a name="Item_span" href="Data-Structures#Item_span">#</a>
+Item.**span**(_start_, _end_)
+
+Return the span of the [Item's](#item) content from _start_ to _end_.
+This is computed with [Item.value()](#Item_value) as
+`item.value()[start:end]`. If the value is _None_, the span will be _None_,
+regardless of the values of _start_ and _end_.
+
 <a name="Item_get_attribute" href="Data-Structures#Item_get_attribute">#</a>
 Item.**get_attribute**(_key_, _default=None_, _inherit=False_)
 <br/>&emsp;&emsp;(see [AttributeBearer.**get_attribute**](#AttributeBearer_get_attribute))
