@@ -26,9 +26,9 @@ See also the [format definition](Data-Model#idrefs) in the data model.
 ### Alignment Expression
 
 An [alignment expression](Alignment-Expression) refers to one or more
-[ids](Data-Structures#AttributeBearer_id) and can select sub-spans of content
-from the [Items](Data-Structures#item) referred by each id. Items are the only
-data structure that may use or be the target of an alignment expression.
+[Items](Data-Structures#item) by their [ids][id] and can select sub-spans
+of content from the items. Items are the only
+data structure that may use or be a referent of an alignment expression.
 
 See also the [format definition](Data-Model#algnexpr) in the data model.
 
@@ -42,10 +42,13 @@ ref.**resolve**(_expression_, _container_)
 Resolve and return the content referenced by _expression_.
 [Ids](Data-Structures#AttributeBearer_id) in _expression_ must be contained
 in _container_. Resolution gets content, not data structures, implying that
-the targets must be [Items](Data-Structures#item).
+the referents must be [Items](Data-Structures#item).
 
-<a name="targets" href="References#targets">#</a>
-ref.**targets**(_ids_, _igt_)
+<a name="referents" href="References#referents">#</a>
+ref.**referents**(_ids_, _igt_)
+
+Return the list of objects in _igt_ by their _ids_. The list of _ids_ can be
+either Tier ids or Item ids.
 
 ### String functions
 
@@ -96,7 +99,7 @@ the delimiters between spans remain as list items.
 >>> ref.spans('a1[3:5]+a2[1:2+3:4]')
 ['a1[3:5]', '+', 'a2[1:2]', '+', 'a2[3:4]']
 >>> ref.spans('a1[3:5]+a2[1:2+3:4]', keep_delimiters=False)
-['a1[3:5]', 'a2[1:2], 'a2[3:4]']
+['a1[3:5]', 'a2[1:2]', 'a2[3:4]']
 
 ```
 
@@ -106,7 +109,16 @@ joining the result: `''.join(ref.spans(expr))`.
 <a name="ids" href="References#ids">#</a>
 ref.**ids**(_expression_)
 
-Return the [Ids][id] within _expression_.
+Return the list of [Ids][id] within _expression_. One id will be returned for
+every selection, even if the same id is used sequentially.
+
+```python
+>>> ref.ids('a1[3:5]+a2[1:2+3:4],a2[5:6],a3')
+['a1', 'a2', 'a2', 'a3']
+>>> ref.ids('a1 a2  a3')
+['a1', 'a2', 'a3']
+
+```
 
 
 [id]: Data-Structures#AttributeBearer_id
