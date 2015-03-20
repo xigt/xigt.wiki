@@ -1,4 +1,4 @@
-# Alignment Expressions
+ > [[Home]] ▸ [[Introduction]] ▸ **Alignment Expressions**
 
 Alignment expressions, such as [alignment](Data Model#alignment),
 [content](Data Model#content), or [segmentation](Data Model#segmentation),
@@ -97,7 +97,7 @@ Given the following items:
 <item id="a1">one</item>
 <item id="a2">two</item>
 ```
-        
+
 
 The following alignment expressions will select the following strings:
 

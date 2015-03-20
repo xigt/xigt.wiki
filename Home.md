@@ -9,38 +9,20 @@ although other kinds of data are possible.
 The main features of Xigt are:
 
 * simple, predictable data structure
-* alignment across tiers by reference via [alignment expressions](AlignmentExpressions)
+* alignment across tiers by reference via [alignment expressions](Alignment-Expressions)
 * lean but versatile schema for standard data
 * easily extensible for other kinds of data
 
-## Xigt Data
+## Documentation
 
-* [Data Model and XML Format](Data Model)
-* [Alignment Expressions](Alignment Expressions)
-* [Basic Schema](Basic Schema)
-* [Schema Extensions](Schema Extensions)
-* [Alternative Formats](Alternative Formats)
-
-## API Reference
-
-* [`xigt.codecs` - Reading And Writing Xigt Corpora](Codecs)
-* [`xigt.model` - Working with data structures](Data Structures)
-* [`xigt.ref` - Working with references](References)
-* [`xigt.query` - Functions for querying data](Queries)
-* [`xigt.importers` - Importing From Other Formats](Importers)
-* [`xigt.exporters` - Exporting To Other Formats](Exporters)
-
-## Theoretical Concerns
-
-* [Properties of IGT Alignment Structures](IGT Structural Properties)
-
-## Tutorials
-
-* [Running Statistics Over A Xigt Corpus](Running Statistics Over A Xigt Corpus)
+* [[Introduction]] - the Xigt data model and formats
+* [[Schemata]] - the default schema and schema extensions
+* [[API Reference]] - the Python API for working with Xigt corpora
+* [[Tutorials]] - practical working examples and instructions
 
 ## See Also...
 
 * The [README](../tree/master/README.md)
 * Some [examples](../tree/master/examples/)
+* [INTENT](https://bitbucket.com/ryageo/intent) - IGT enrichment using Xigt
 * A [Xigt Editor](https://github.com/glenn-slayden/igt-editor) for Windows
-

@@ -1,4 +1,5 @@
-# The Xigt Data Model
+
+ > [[Home]] ▸ [[Introduction]] ▸ **Data Model**
 
 Xigt was made to facilitate computational processing of annotated
 language data, so the data model was designed to be simple and
@@ -276,7 +277,7 @@ as shown below:
     <olac:olac xmlns:olac="http://www.language-archives.org/OLAC/1.1/"
      xmlns="http://purl.org/dc/elements/1.1/"
      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/ 
+     xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/
         http://www.language-archives.org/OLAC/1.1/olac.xsd">
       <creator>Hrafnbjargarson, Gunnar Hrafn</creator>
       <date>2004</date>

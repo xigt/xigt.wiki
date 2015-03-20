@@ -1,3 +1,6 @@
+
+ > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **Codecs**
+
 # `xigt.codecs` - Reading/Writing Xigt Corpora
 
 Corpora using the [Xigt Data Model](Data Model) can be stored losslessly

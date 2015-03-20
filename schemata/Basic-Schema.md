@@ -1,4 +1,6 @@
-# Definitions in the Basic Schema
+
+ > [[Home]] ▸ [[Introduction]] ▸ **Basic Schema**
+
 
 The [basic (i.e. non-extended) Xigt schema](../master/schema/xigt.rnc)
 contains useful defaults for common kinds of IGT instances. It defines

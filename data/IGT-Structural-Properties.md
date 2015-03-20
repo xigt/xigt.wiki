@@ -1,3 +1,6 @@
+
+ > [[Home]] ▸ [[Introduction]] ▸ **Structural Properties**
+
 Xigt's [alignment expressions](Alignment Expressions) allow for a very
 free alignment structure, although most data will not require such
 power. It is helpful to consider the possible, or likely, structures of
