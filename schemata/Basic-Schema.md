@@ -1,5 +1,5 @@
 
- > [[Home]] ▸ [[Introduction]] ▸ **Basic Schema**
+ > [[Home]] ▸ [[Schemata]] ▸ **Basic Schema**
 
 
 The [basic (i.e. non-extended) Xigt schema](../master/schema/xigt.rnc)
