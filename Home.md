@@ -1,4 +1,4 @@
-# Xigt: eXtensible Interlinear Glossed Text
+## Xigt: eXtensible Interlinear Glossed Text
 
 Xigt is both a *data model* for representing annotations of natural
 language data, as well as the canonical XML serialization of this data
@@ -13,14 +13,14 @@ The main features of Xigt are:
 * lean but versatile schema for standard data
 * easily extensible for other kinds of data
 
-## Documentation
+### Documentation
 
 * [[Introduction]] - the Xigt data model and formats
 * [[Schemata]] - the default schema and schema extensions
 * [[API Reference]] - the Python API for working with Xigt corpora
 * [[Tutorials]] - practical working examples and instructions
 
-## See Also...
+### See Also...
 
 * The [README](../tree/master/README.md)
 * Some [examples](../tree/master/examples/)
