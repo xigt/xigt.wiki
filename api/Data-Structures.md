@@ -1,5 +1,5 @@
 
- > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **Data Structures**
+ > [[Home]] ▸ [[API Reference]] ▸ **Data Structures**
 
 The six data structures in the Xigt [[Data Model]] are eponymously
 represented in the API: [XigtCorpus](#xigtcorpus), [Igt](#igt),

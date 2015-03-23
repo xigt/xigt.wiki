@@ -1,5 +1,5 @@
 
- > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **Queries**
+ > [[Home]] ▸ [[API Reference]] ▸ **Queries**
 
 The [xigt.ref](References) module (see [[References]]) describes the basic
 mechanics of resolving references in Xigt data, but often a more complex query

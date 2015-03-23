@@ -1,5 +1,5 @@
 
- > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **References**
+ > [[Home]] ▸ [[API Reference]] ▸ **References**
 
 Xigt's relatively [flat structure](Data-Model) makes references an important
 way of showing the structure in IGT data. There are three
@@ -37,7 +37,7 @@ See also the [format definition](Data-Model#algnexpr) in the data model.
 ### Interpretive functions
 
 <a name="resolve" href="References#resolve">#</a>
-ref.**resolve**(_expression_, _container_)
+ref.**resolve**(_container_, _expression_)
 
 Resolve and return the content referenced by _expression_.
 [Ids](Data-Structures#AttributeBearer_id) in _expression_ must be contained
@@ -45,10 +45,20 @@ in _container_. Resolution gets content, not data structures, implying that
 the referents must be [Items](Data-Structures#item).
 
 <a name="referents" href="References#referents">#</a>
-ref.**referents**(_ids_, _igt_)
+ref.**referents**(_igt_, _id_)
 
-Return the list of objects in _igt_ by their _ids_. The list of _ids_ can be
-either Tier ids or Item ids.
+Get ids referred by the object denoted by _id_.
+
+<a name="referrers" href="References#referrers">#</a>
+ref.**referrers**(_igt_, _id_)
+
+Get ids denoting objects that refer to _id_.
+
+<a name="resolve_ids" href="References#resolve_ids">#</a>
+ref.**resolve_ids**(_igt_, _ids_)
+
+Return the list of objects in _igt_ denoted by their _ids_. The list of _ids_
+can be either Tier ids or Item ids.
 
 ### String functions
 

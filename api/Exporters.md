@@ -1,2 +1,2 @@
 
- > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **Exporters**
+ > [[Home]] ▸ [[API Reference]] ▸ **Exporters**

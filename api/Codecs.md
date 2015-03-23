@@ -1,5 +1,5 @@
 
- > [[Home]] ▸ [API Reference](Home#api-reference) ▸ **Codecs**
+ > [[Home]] ▸ [[API Reference]] ▸ **Codecs**
 
 The `xigt.codecs` package contains modules (currently only one:
 [XigtXml](#xigtxml)) for reading and writing Xigt corpora.
