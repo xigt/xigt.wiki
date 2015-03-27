@@ -54,11 +54,6 @@ ref.**referrers**(_igt_, _id_)
 
 Get ids denoting objects that refer to _id_.
 
-<a name="resolve_ids" href="References#resolve_ids">#</a>
-ref.**resolve_ids**(_igt_, _ids_)
-
-Return the list of objects in _igt_ denoted by their _ids_. The list of _ids_
-can be either Tier ids or Item ids.
 
 ### String functions
 
