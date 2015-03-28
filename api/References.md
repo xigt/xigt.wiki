@@ -19,7 +19,7 @@ See also the [format definition](Data-Model#idref) in the data model.
 
 ### IdRefs
 
-Refers to a single [id].
+Refers to one or more space-delimited [ids][id].
 
 See also the [format definition](Data-Model#idrefs) in the data model.
 
