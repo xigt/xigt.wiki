@@ -39,10 +39,10 @@ See also the [format definition](Data-Model#algnexpr) in the data model.
 <a name="resolve" href="References#resolve">#</a>
 ref.**resolve**(_container_, _expression_)
 
-Resolve and return the content referenced by _expression_.
-[Ids](Data-Structures#AttributeBearer_id) in _expression_ must be contained
-in _container_. Resolution gets content, not data structures, implying that
-the referents must be [Items](Data-Structures#item).
+Resolve and return the content referenced by _expression_. [Ids][id] in
+_expression_ must be contained in _container_. Resolution gets content, not
+data structures, implying that the referents must be
+[Items](Data-Structures#item).
 
 <a name="referents" href="References#referents">#</a>
 ref.**referents**(_igt_, _id_)
@@ -53,6 +53,20 @@ Get ids referred by the object denoted by _id_.
 ref.**referrers**(_igt_, _id_)
 
 Get ids denoting objects that refer to _id_.
+
+<a name="dereference" href="References#dereference">#</a>
+ref.**dereference**(_obj_, _refattr_)
+
+Return the object referred by the first (possibly only) [Id][id] in _refattr_,
+where _refattr_ exists on _obj_ and the referred object is contained by the
+[Igt][igt] of _obj_. Raises a XigtLookupError if _obj_ has no Igt.
+
+<a name="dereference_all" href="References#dereference_all">#</a>
+ref.**dereference_all**(_obj_, _refattr_)
+
+Return all objects referred by the [Ids][id] in _refattr_, where _refattr_
+exists on _obj_ and the referred objects are contained by the [Igt][igt] of
+_obj_. Raises a XigtLookupError if _obj_ has no Igt.
 
 
 ### String functions
@@ -127,3 +141,4 @@ every selection, even if the same id is used sequentially.
 
 
 [id]: Data-Structures#AttributeBearer_id
+[igt]: Data-Structures#igt

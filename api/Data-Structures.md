@@ -341,7 +341,7 @@ Metadata.**get_attribute**(_key_, _default=None_, _inherit=False_)
 
 ([AttributeBearer](#attributebearer))
 
-**Meta**(_id=None_, _type=None_, _attributes=None_, _text=None_)
+**Meta**(_id=None_, _type=None_, _attributes=None_, _text=None_, _children=None_)
 
 ##### Members and Properties
 
@@ -349,6 +349,23 @@ Metadata.**get_attribute**(_key_, _default=None_, _inherit=False_)
 Meta.**text**
 
 The textual metadata content.
+
+<a name="Meta_children" href="Data-Structures#Meta_children">#</a>
+Meta.**children**
+
+Any non-textual meta content. Because Meta objects can contain nested
+structures that are not constrained by Xigt, they need to be stored somehow so
+they can be produced again when serializing a corpus. If no special parser is
+available for these structures, they are left as strings. For instance, in the
+following XML snippet, there is a nested `<dc:description>` elements:
+
+```xml
+<metadata>
+  <meta>
+    <dc:description>This corpus has dublin-core metadata</dc:description>
+  </meta>
+</metadata>
+```
 
 <a name="Meta_id" href="Data-Structures#Meta_id">#</a>
 Meta.**id**
