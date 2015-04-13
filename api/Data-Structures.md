@@ -104,6 +104,21 @@ Return the [Item](#item) in the [Igt](#igt) whose [id](#AttributeBearer_id) is
 _item_id_. Since all Items must have a unique id within the Igt, they can be
 indexed at the Igt-level.
 
+<a name="Igt_get_any" href="Data-Structures#Igt_get_any">#</a>
+Igt.**get_any**(_obj_id_, _default=None_)
+
+Return the [Item](#item) or [Tier](#tier) in the [Igt](#igt) whose
+[id](#AttributeBearer_id) is _obj_id_. This is useful if it is unknown or
+ambiguous whether the referred object is an Item or Tier, otherwise, the
+[get_item()](Data-Structures#Igt_get_any) or [get()](Data-Structures#Igt_get)
+methods are better.
+
+This is equivalent to:
+
+```python
+igt.get(obj_id, default=igt.get_item(obj_id, default=default))
+```
+
 <a name="Igt_get" href="Data-Structures#Igt_get">#</a>
 Igt.**get**(_obj_id_, _default=None_)
 <br/>&emsp;&emsp;(see [Container.get](#Container_get))
