@@ -1,7 +1,7 @@
  > [[Home]] ▸ [[Introduction]] ▸ **Alignment Expressions**
 
-Alignment expressions, such as [alignment](Data Model#alignment),
-[content](Data Model#content), or [segmentation](Data Model#segmentation),
+Alignment expressions, such as [alignment](Data-Model#alignment),
+[content](Data-Model#content), or [segmentation](Data-Model#segmentation),
 are used for both simple and complex referencing of data and annotations
 in Xigt.
 
