@@ -173,7 +173,7 @@ will be multiple tiers with the same `type`, such as when an instance
 contains multiple phrases, which could result in multiple words tiers
 (one for segmenting each phrase).
 
-In order to enable [alignment expressions](Alignment Expressions) to
+In order to enable [alignment expressions](Alignment-Expressions) to
 work for the contained items, reference attributes of the same name must
 be specified at the tier level and select the target tier of the
 alignment expressions.
@@ -422,7 +422,7 @@ The [alignment](#alignment) reference attribute can co-occur with the
 ```
 
 The [content](#content) attribute uses
-[alignment expressions](Alignment Expressions) to select the content of
+[alignment expressions](Alignment-Expressions) to select the content of
 [item](#item) elements from other items. In the example above, the
 morphemes tier has two morphemes for the single word "baixou". Rather
 than write out the content of the morphemes "bai" and "xou", the content
@@ -507,7 +507,7 @@ Xigt's format for identifiers.
 ### AlgnExpr
 
 The [AlgnExpr](#algnexpr) reference attribute value describes valid
-[alignment expressions](Alignment Expressions):
+[alignment expressions](Alignment-Expressions):
 
 ```perl
 /[A-Za-z][-.\w]*(\[\d+:\d+([,+]\d+:\d+)*\])?([,+][A-Za-z][-.\w]*(\[\d+:\d+([,+]\d+:\d+)*\])?)*/
