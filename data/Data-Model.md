@@ -101,7 +101,7 @@ to show annotation alignments. Instead, reference attributes on the
 annotation elements select the elements they annotate. While the
 canonical serialization of Xigt data is in XML, the reference attributes
 do not use XML's `ID` and `IDREF` to establish the link, but instead use
-[alignment expressions](Alignment Expressions). By using alignment
+[alignment expressions](Alignment-Expressions). By using alignment
 expressions, these references can select more than one target element,
 or can select parts of an element.
 
