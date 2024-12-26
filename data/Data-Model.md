@@ -312,7 +312,7 @@ or
 Reference attributes in Xigt are used to specify alignments between
 data. [Tier](#tier) elements use them to select one other tier (the
 tier that it annotates), while [item](#item) elements generally use
-[alignment expressions](Alignment Expressions) to do complex (or
+[alignment expressions](Alignment-Expressions) to do complex (or
 not-so-complex) alignments with other items. All Xigt documents allow
 three kinds of reference attributes: [alignment](#alignment),
 [content](#content), and [segmentation](#segmentation). Xigt extensions
